@@ -1,4 +1,4 @@
-![Sachin Yadav — Digital VLSI, RTL design and verification. Signed 4-bit multiplier waveform.](assets/datapath.png)
+![Sachin Yadav — Digital VLSI, RTL design and verification. Signed 4-bit multiplier waveform.](datapath.png)
 
 I’m Sachin, an Electrical Engineering student at **SGSITS, Indore**. I build arithmetic circuits and write tests that push them into awkward corners. One of my favorites is `−8 × −1`. Both operands fit in four signed bits. The answer needs five.
 
