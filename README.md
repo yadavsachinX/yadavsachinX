@@ -13,7 +13,7 @@ Those two rows start as overlapping three-bit windows of the multiplier. The RTL
 
 ## On the bench
 
-### [Comparative Study of Multipliers ↗](https://github.com/yadavsachinX/Comparative-Study-of-Macs)
+### [Comparative Study of Multipliers ↗](https://github.com/yadavsachinX/Comparative-Study-of-Multipliers)
 
 | Datapath | What I built |
 | --- | --- |
